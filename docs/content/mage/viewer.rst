@@ -250,22 +250,10 @@ The filling of a rectangle reflects the alignment quality between the 2 proteins
 .. image:: img/synteny.PNG
 
 
- 
-
 **Example**:
 
 .. image:: img/img10.png
 
-How to read the synteny maps with representation grouped by taxonomy ?
-----------------------------------------------------------------------
-
-Syntenies are computed from the PkGDB database for the first map and from the NCBI databank for the second map. Each line refers to a taxon for which the name is displayed on the left side, followed by the number of different species organized in synteny in the observed genomic region. The taxonomic rank can be modified through the «Option» button.
-
-On the maps, a coloured box represents the synteny conservation with the reference gene for at least an organism of taxon of the row. Boxes have the same size that the corresponding reference gene and the synteny map is lined with Genome Browser to ease comparisons.
-
-The color of the block corresponds to species percentage which have a synteny with the reference gene. This percentage is computed by dividing the organisms number of taxon in synteny for the corresponding gene by the total organisms number of the taxon.
-
-.. image:: img/img11.png
 
 **Percentage of species in synteny**
 
