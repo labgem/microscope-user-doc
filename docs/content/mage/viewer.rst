@@ -21,7 +21,7 @@ The predicted CDSs are indicated by rectangles on each frame.
 
 The blue lines symbolize the coding prediction curve. They increase when coding probability is high and drop when the coding probability is low.
 
-.. image:: img/BG_overview1bis.png
+.. image:: img/BG_overview1.png
 
 
 What is the meaning of the Genomic Object color code ?
@@ -83,12 +83,13 @@ There are different ways to select a specific gene:
 
 * From result tables:
 
-.. image:: img/imgintermediaire.png
-	:width: 10%
+Certain tools such as MacSyFinder returns groups of genes. From their results tables pages, clicking on the magnifying glass in the column *Move To* brings to the darkened selected area on the genome browser page. 
+
+.. image:: img/area-magnifying-glass-move-to-from-result-tables-macsyfinder.png
 
 * From the toolbar below the synteny maps:
 
-.. image:: img/img5.png
+.. image:: img/viewer-navigate-move-to-toolbar.png
 
 After a *Move To* action, the Genome Browser will be reloaded and centered around the corresponding area or gene and the selected area will be highlight.
 
@@ -194,7 +195,7 @@ If you click on a repeat region label, you obtain the detailed list of the repea
 Syntenies
 =========
 
-What is a synteny ?
+What is a synteny?
 -------------------
 
 **Definitions**
@@ -215,13 +216,6 @@ What is a synteny ?
 * Sequence similarity : BlastP Bidirectional Best Hit OR at least 30% identity on 80% of the shortest sequence (minLrap 0.8)
 * Co-localization: Gap = 5
 
-What are the different display modes for syntenies vizualisation?
------------------------------------------------------------------
-
-Two modes are available for the representation of the syntenies :
-(1)A representation by pairs of genomes from PkGDB database and from NCBI databank.
-(2)A representation with species grouped by taxonomy.
-
 How to switch from a mode to another one?
 -----------------------------------------
 
@@ -234,7 +228,7 @@ The «Switch» button (1), between the genome browser and the synteny maps, allo
 .. image:: img/viewer_option.png
 	:width: 100%
 
-How to read the synteny maps with representation by pairs of genomes?
+How to read the synteny maps?
 ---------------------------------------------------------------------
 
 The synteny maps are calculated for all pairs of genomes from the PkGDB database (first synteny map) or from the NCBI databank (second map). They represent the distribution of homologs of the current genome in other genomes from these databases. Each row on the map corresponds to one genome replicon (chromosome or plasmid) whose name is indicated on the left. In contrast to the genomic map, there is no scale on the synteny map: a rectangle has the same size as the CDS to which it is homolog.
@@ -253,11 +247,6 @@ The filling of a rectangle reflects the alignment quality between the 2 proteins
 **Example**:
 
 .. image:: img/img10.png
-
-
-**Percentage of species in synteny**
-
-.. image:: img/img12.png
 
 How to zoom in on a synteny group ?
 -----------------------------------
