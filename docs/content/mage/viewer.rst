@@ -216,17 +216,15 @@ What is a synteny?
 * Sequence similarity : BlastP Bidirectional Best Hit OR at least 30% identity on 80% of the shortest sequence (minLrap 0.8)
 * Co-localization: Gap = 5
 
-How to switch from a mode to another one?
+How to Adjust Your Genome Browser Display?
 -----------------------------------------
 
-The «Switch» button (1), between the genome browser and the synteny maps, allows to change your visualization mode. Also, the «Option» button (2) and «Display preference» interface (3) allow to change:
+The «Genome Browser Options » (1) and «Display preference» (2) as well as the «Option» button (3) open an interface that allows to change:
 
 * the vizualisation mode.
-* the taxon choice for the representation with species grouped by taxonomy (Phylum, Class, Order, Family, Species).
-* the default organism / taxonomy entries selection, so you can manage your own selections.
+* the default organism entries selection, so you can manage your own selections.
 
 .. image:: img/viewer_option.png
-	:width: 100%
 
 How to read the synteny maps?
 ---------------------------------------------------------------------
@@ -253,13 +251,7 @@ How to zoom in on a synteny group ?
 
 If you click on a synteny group, it opens a popup *synton visualization window* which shows a more detailed view of the syntenies.
 
-* **Representation by pairs of genomes**
-
 .. image:: img/img13.png
-
-* **Representation with species grouped by taxonomy**
-
-.. image:: img/img14.png
 
 .. _viewer-artemis:
 
