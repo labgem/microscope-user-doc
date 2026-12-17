@@ -19,12 +19,12 @@ The database is highly curated with hierarchical structure for AMR proteins, man
 `Feldgarden M, Brover V, Gonzalez-Escalona N, Frye JG, Haendiges J, Haft DH, Hoffmann M, Pettengill JB, Prasad AB, Tillman GE, Tyson GH, Klimke W. AMRFinderPlus and the Reference Gene Catalog facilitate examination of the genomic links among antimicrobial resistance, stress response, and virulence. Sci Rep. 2021 Jun 16;11(1):12728. doi: 10.1038/s41598-021-91456-0. PMID: 34135355; PMCID: PMC8208984. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8208984/>`_
 
 How to access to the Antibiotic Resistance predictions?
---------------------------------
+-------------------------------------------------------
 
 AMRFinderPlus predictions can be accessed via the Resistome page, located in the Comparative Genomics section of the main navigation menu. Results can also be queried through the “Search by Keywords” page under “Resistome results” in the Search/Export section.
 
 How to read AMRFinderPlus results?
---------------------------------
+----------------------------------
 
 .. image:: img/amrfinder.png
 

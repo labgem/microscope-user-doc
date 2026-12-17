@@ -24,16 +24,16 @@ The blue lines symbolize the coding prediction curve. They increase when coding 
 .. image:: img/BG_overview1.png
 
 
-What is the meaning of the Genomic Object color code ?
-------------------------------------------------------
+What is the meaning of the Genomic Object color code?
+-----------------------------------------------------
 
 The rectangles symbolising each Genomic Object (CDS, RNA...) follow a color code that corresponds to their annotation status, summarized below:
 
 .. image:: img/ColorCode_900.png
 
 
-How to move along the sequence ?
---------------------------------
+How to move along the sequence?
+-------------------------------
 
 1) You can navigate along the selected sequence by using the grey arrows located on the left and right sides of the genomic map.
 2) You can also enter directly a genomic coordinate and then click on **VIEW**.
@@ -43,8 +43,8 @@ If several genes have been annotated with the same gene name, the window will mo
 
 .. image:: img/viewer_navigate.png
 
-What does the right click do ?
--------------------------------------------------
+What does the right click do?
+-----------------------------
 
 There is a contextual menu in the genome browser, you may obtain different options depending on your position.
 
@@ -72,8 +72,8 @@ Right click on a synteny:
 * GeneInfo: open the gene information page
 * MoveTo: the Genome Browser will be reloaded and centered around the corresponding object in the new selected sequence and the browser length will be adapted.
 
-Why sometimes is there a dark area ?
--------------------------------------------------
+Why is there sometimes a dark area?
+-----------------------------------
 
 .. image:: img/BG_overview3.PNG
 
@@ -83,7 +83,7 @@ There are different ways to select a specific gene:
 
 * From result tables:
 
-Certain tools such as MacSyFinder returns groups of genes. From their results tables pages, clicking on the magnifying glass in the column *Move To* brings to the darkened selected area on the genome browser page. 
+Some tools, such as MacSyFinder, return a genomic region. On their result tables page, clicking the magnifying glass icon in the *Move To* column redirects you to the selected region, which is highlighted in black in the genome browser.
 
 .. image:: img/area-magnifying-glass-move-to-from-result-tables-macsyfinder.png
 
@@ -95,21 +95,21 @@ After a *Move To* action, the Genome Browser will be reloaded and centered aroun
 
 .. _viewer_matrix:
 
-What is the Matrix ?
---------------------
+What is the Matrix?
+-------------------
 
 For a given genome several gene Matrices can be built for gene detection. You can select a given matrix be using the **Matrix** menu located below the genomic map. Then click on **View**: the Coding prediction curves are updated.
 
-How to access a gene’s information ?
-------------------------------------
+How to access a gene’s information?
+-----------------------------------
 
 * 1) Enter a specific gene name or gene label into the right-most edit button below the genomic map, then click on **Getinfo** (opens an editable Genomic Object annotation window)
 * 2) Click on a gene label in the table annotation editor (read-only window)
 * 3) Click directly on a genomic object in the genomic map (editable annotation window)
 * 4) Right-click on a genomic object in the genomic map then select **Open** option (editable annotation window)
 
-How to access the annotation history of a genomic object ?
-----------------------------------------------------------
+How to access the annotation history of a genomic object?
+---------------------------------------------------------
 
 .. image:: img/historic.PNG
 
@@ -118,24 +118,24 @@ The history opens in a new window, allowing you to follow the annotation’s evo
 
 .. image:: img/gene_history.png
 
-How to use the "Export to Gene Cart" button ?
----------------------------------------------
+How to use the "Export to Gene Cart" button?
+--------------------------------------------
 
 The **Export to Gene Cart** button allows you to export all genomic objects contained in the genomic map to a Gene Cart.
 See :ref:`here <genecarts-popup>` for more help.
 
 .. _viewer-create:
 
-Can I create a new genomic object ?
------------------------------------
+Can I create a new genomic object?
+----------------------------------
 
 The **NEW** button located below the genomic map allows you to create a new genomic object. If you click on the button, a pop-up will open, you have to choose the type of object you want to create, then the Genomic Object Editor window opens.
 You have to manually fill in all fields to create your new object. You have to specify its Begin, End, Frame, Mutation, Product, ... Then click on **SAVE**.
 
 * Please note that you can’t delete a genomic object from the database.
 
-How to read the table of annotated genomic objects ?
-----------------------------------------------------
+How to read the table of annotated genomic objects?
+---------------------------------------------------
 
 * **Sequence**: if you click on the DNA icon, it opens a new window with the sequences (nucleic and protein) of the genomic object
 * **Label**: it gives you the label of the genomic object. If you click on it, the Gene Annotation Editor will popup for this Genomic Object
@@ -156,8 +156,8 @@ How to read the table of annotated genomic objects ?
 * **Pi**: Isoelectric point
 * **History**: Access to the annotation history of the genomic object
 
-Which program is used to detect the repeats ?
----------------------------------------------
+Which program is used to detect the repeats?
+--------------------------------------------
 
 Repeat detection is performed by the Repsek program.
 
@@ -166,8 +166,8 @@ Repeat detection is performed by the Repsek program.
 **Reference**: `Achaz G, Boyer F, Rocha EP, Viari A, Coissac E. Repseek, a tool to retrieve approximate repeats from large DNA sequences. Bioinformatics. 2007 Jan1;23(1):119-21. <http://www.ncbi.nlm.nih.gov/pubmed/17038345>`_
 
 
-How to read the Repeat Regions table ?
---------------------------------------
+How to read the Repeat Regions table?
+-------------------------------------
 
 * **Sequence**: Access to the nucleic sequence of the repeat region
 * **Id**: Label of the repeat region on the replicon
@@ -196,7 +196,7 @@ Syntenies
 =========
 
 What is a synteny?
--------------------
+------------------
 
 **Definitions**
 
@@ -217,7 +217,7 @@ What is a synteny?
 * Co-localization: Gap = 5
 
 How to Adjust Your Genome Browser Display?
------------------------------------------
+------------------------------------------
 
 The «Genome Browser Options » (1) and «Display preference» (2) as well as the «Option» button (3) open an interface that allows to change:
 
@@ -227,7 +227,7 @@ The «Genome Browser Options » (1) and «Display preference» (2) as well as th
 .. image:: img/viewer_option.png
 
 How to read the synteny maps?
----------------------------------------------------------------------
+-----------------------------
 
 The synteny maps are calculated for all pairs of genomes from the PkGDB database (first synteny map) or from the NCBI databank (second map). They represent the distribution of homologs of the current genome in other genomes from these databases. Each row on the map corresponds to one genome replicon (chromosome or plasmid) whose name is indicated on the left. In contrast to the genomic map, there is no scale on the synteny map: a rectangle has the same size as the CDS to which it is homolog.
 
@@ -246,8 +246,8 @@ The filling of a rectangle reflects the alignment quality between the 2 proteins
 
 .. image:: img/img10.png
 
-How to zoom in on a synteny group ?
------------------------------------
+How to zoom in on a synteny group?
+----------------------------------
 
 If you click on a synteny group, it opens a popup *synton visualization window* which shows a more detailed view of the syntenies.
 
@@ -267,8 +267,8 @@ Artemis is a free genome viewer and annotation tool that allows visualisation of
 
 **Reference**: `Rutherford K, Parkhill J, Crook J, Horsnell T, Rice P, Rajandream MA, Barrell B. Artemis: sequence visualization and annotation. Bioinformatics. 2000 Oct;16(10):944-5 <http://www.ncbi.nlm.nih.gov/pubmed/11120685>`_
 
-How to open Artemis ?
----------------------
+How to open Artemis?
+--------------------
 
 You can access the Artemis application by using:
 
@@ -281,8 +281,8 @@ A new window appears with the Artemis interface. All genomic objects are listed 
 
 .. image:: img/img16.png
 
-How to use Artemis to identify alternative Start codons ?
-------------------------------------------------------------
+How to use Artemis to identify alternative Start codons?
+--------------------------------------------------------
 
 Double click on an object to select it in the upper part of the window. The object is then positioned at its start position.
 
@@ -294,8 +294,8 @@ Double click on an object to select it in the upper part of the window. The obje
 
 Once you have identified an alternative Start codon, you can copy its position and change the value in the :ref:`Gene annotation editor <mage>` window of your gene.
 
-What do I do if java doesn’t work on my computer ?
---------------------------------------------------
+What do I do if java doesn’t work on my computer?
+-------------------------------------------------
 
 Go to the Artemis Website: `http://www.sanger.ac.uk/resources/software/artemis/ <http://www.sanger.ac.uk/resources/software/artemis/>`_
 

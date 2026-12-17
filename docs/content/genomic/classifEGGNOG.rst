@@ -1,8 +1,8 @@
 .. _eggnog:
 
-###############################
+#######################################################
 EGGNOG Automatic Classification based on COG categories
-###############################
+#######################################################
 
 
 eggNOG database (version 5.0.2)
@@ -25,7 +25,7 @@ Moreover, general free text descriptions and COG functional categories were upda
 **Reference**: `eggNOG 5.0: a hierarchical, functionally and phylogenetically annotated orthology resource based on 5090 organisms and 2502 viruses. Jaime Huerta-Cepas, Damian Szklarczyk & al. Nucleic Acids Research, Volume 47, Issue D1, 08 January 2019, Pages D309–D314. <https://doi.org/10.1093/nar/gky1085>`_
 
 eggNOG-mapper (version 2.1.12)
------------------------------
+------------------------------
 
 eggNOG-mapper is a tool for fast functional annotation of novel sequences. 
 It uses precomputed orthologous groups and phylogenies from the eggNOG database to transfer functional information
@@ -43,7 +43,7 @@ We run eggnog-mapper using EGGNOGDB and diamond for the alignement.
 **Reference**: `Fast genome-wide functional annotation through orthology assignment by eggNOG-mapper. Jaime Huerta-Cepas, Damian Szklarczyk, Lars Juhl Jensen, Christian von Mering and Peer Bork. Submitted (2016). <https://doi.org/10.1093/molbev/msx148>`_
 
 EGGNOG Automatic Classification page
------------------------------
+------------------------------------
 
 This page presents statistics on reference genome genes classified by eggNOG in Orthologous Groups (OG) by COG functional categories.
 
